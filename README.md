@@ -1,3 +1,4 @@
+<img width="1912" height="860" alt="2026-12-04_23-36-34" src="https://github.com/user-attachments/assets/76b0599b-afab-4dfc-9306-2297a626132b" />
 # ALINA EDIT MODS 7D2D
 
 **Визуальный редактор, конструктор и анализатор модов для 7 Days to Die (RU / EN)**
