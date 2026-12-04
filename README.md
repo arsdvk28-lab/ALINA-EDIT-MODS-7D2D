@@ -1,10 +1,10 @@
-<img width="1912" height="860" alt="2026-12-04_23-36-34" src="https://github.com/user-attachments/assets/76b0599b-afab-4dfc-9306-2297a626132b" />
 # ALINA EDIT MODS 7D2D
 
 **Визуальный редактор, конструктор и анализатор модов для 7 Days to Die (RU / EN)**
+<img width="1059" height="482" alt="2026-12-05_08-14-05" src="https://github.com/user-attachments/assets/00448342-9d4b-4b58-b4d9-134676ba40c5" />
 
 > Делалось для себя и для сообщества — чтобы любой игрок мог спокойно собирать свои моды, менять баланс и быстро находить ошибки в XML без лишней рутины. Пожалуйста, пользуйтесь на здоровье!
-
+<img width="1912" height="860" alt="2026-12-04_23-36-34" src="https://github.com/user-attachments/assets/7266c09c-4ac0-4ea0-83b9-fd287ba6ee9a" />
 ---
 
 ## Оглавление
